@@ -32,8 +32,8 @@ class Product(models.Model):
         blank=True, null=True, verbose_name="Цена",
         # help_text="Введите цену"
     )
-    is_available = models.BooleanField(default=True, blank=True, null=True,)
-    is_published = models.BooleanField(default=False, blank=True, null=True,)
+    is_available = models.BooleanField(default=True, blank=True, null=True, verbose_name="Создан",)
+    is_published = models.BooleanField(default=False, blank=True, null=True, verbose_name="Опубликован")
 
     created_at = models.DateTimeField(
         auto_now_add=True
